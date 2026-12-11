@@ -127,6 +127,14 @@ cd project/portal
 
 [Apache-2.0](LICENSE)
 
+### 별도 라이선스가 필요한 라이브러리
+
+| 라이브러리 | 사용하는 곳 | 라이선스 |
+|---|---|---|
+| [Highcharts](https://www.highcharts.com) | `project/portal`, `project/ovp`의 차트와 관계 그래프 | Highsoft 상용 라이선스 |
+
+Highcharts는 Apache-2.0 적용 대상이 아니며, 본 저장소는 Highcharts 파일을 포함하지 않습니다. `npm ci`로 설치할 때 Highcharts가 함께 내려받아지므로, 사용 목적에 맞는 라이선스를 [Highcharts 라이선스 안내](https://shop.highcharts.com/license)에서 확인하고 직접 확보해야 합니다.
+
 인증 정보와 개인 환경 설정은 저장소에 등록하지 않습니다.
 
 ---
